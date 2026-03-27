@@ -98,7 +98,7 @@ mvn test
 
 ## ⚠️ Known Setup Note
 
-The `ebay-request-tracker-starter` must be installed in your local Maven repo before building. If you hit a `RequestTrackerAutoConfiguration not found` error, the starter JAR was likely packaged as an executable fat JAR instead of a plain library — classes need to be at the root of the JAR, not nested under `BOOT-INF/classes/`.
+The `request-tracker-starter` must be installed in your local Maven repo before building. If you hit a `RequestTrackerAutoConfiguration not found` error, the starter JAR was likely packaged as an executable fat JAR instead of a plain library — classes need to be at the root of the JAR, not nested under `BOOT-INF/classes/`.
 
 ---
 
